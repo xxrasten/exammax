@@ -1,8 +1,11 @@
 theme=light
 notifications=on
+<<<<<<< HEAD
 <<<<<<< Updated upstream
 
 и БЛА БЛА БЛА КОРОЧЕ БАЗА
 =======
 font=medium
 >>>>>>> Stashed changes
+=======
+>>>>>>> ui-features
