@@ -1,4 +1,3 @@
-theme=light
+theme=black
 notifications=on
 
-и БЛА БЛА БЛА КОРОЧЕ БАЗА
