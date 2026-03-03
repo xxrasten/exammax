@@ -1,4 +1,3 @@
-System v2.0
+System v1.0
 Status: working
-Mode: advanced
-Security: enabled
+Mode: basic
