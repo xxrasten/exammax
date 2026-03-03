@@ -1,0 +1,4 @@
+theme=light
+notifications=on
+
+и БЛА БЛА БЛА КОРОЧЕ БАЗА
